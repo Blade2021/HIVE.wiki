@@ -1,0 +1,15 @@
+# What is this Karma system?
+In an effort to provide a means of rewarding users who help out in the community, the karma system was implemented.  When a user (such as yourself) is helped by another member in some sort of task, you can then use points that you've earned to send them positive karma.  This also works if you are the one helping a member, they can send you positive karma, which increases your karma rank.
+
+On the opposite end of the spectrum, we have negative karma.  Its not advised to really give out negative karma unless you really need to but the option is there.  Negative karma can also be sent to a user which will then bring down their karma rank.
+
+Both of these options require POINTS which are defined below.
+
+# How do I use it?
+In order to send karma (positive or negative), you must accumulate at least one point.  Each karma sent is paid for in these points.  So how do I get these points?  Well for $2.99, just kidding, I don't do that ;)  You earn points by participating in the discord server each day.  There is not a current hard limit on how many points you earn but we suggest having two to three for situations where multiple users assist you in a task.
+
+# Do I HAVE to use my points?
+Short answer: No
+Long answer: What else are you going to do with them?
+
+You are not required to send karma every time someone helps you, nor are they required to give you karma if you assist them.  This system uses the courtesy system.  Like tipping.  If you feel as if you want to reward then in some fashion, exchange your points for karma to that user.  We are asking that users RESPECT the decision of giving away karma.  You SHOULD NOT ask for karma, nor should you expect karma after helping someone.  We fully appreciate the help from everyone in the community and strive to continue that path going forward.
