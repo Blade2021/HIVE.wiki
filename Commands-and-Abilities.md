@@ -33,7 +33,9 @@
 
 # References
 ## What is a reference?
-With some much appreciated assistance from the staff on the discord server, we are compiling a library of information for common products, services, and methods that have to do with home automation.  This list is accessible by using the ReferenceList command.  If there is something on there you would like to learn more about you just have to use the bot prefix plus the article title.  
+With some much appreciated assistance from the staff on the discord server, we are compiling a library of information for common products, services, and methods that have to do with home automation. This list is accessible by using the ReferenceList command.  If there is something on there you would like to learn more about you just have to use the bot prefix plus the article title.  
   
 For instance, if we wanted to read how to use zigbee, we would type: **~zigbee**  
 HIVE will then try to send you a direct message with the information requested.
+
+**Reference Library Repo:** https://github.com/Blade2021/HIVE-RefData
