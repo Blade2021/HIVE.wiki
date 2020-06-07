@@ -1,5 +1,8 @@
 # What can HIVE do?
 ## Public Commands:
+  
+**ALL COMMANDS ARE NOT CASE SENSITIVE!**
+  
 ### Utility Commands
 **Info** - Get a Direct Message sent to yourself with a list of public commands.  
 **Code** - Post to the channel helpful information on formatting code in discord.  
@@ -13,7 +16,7 @@
 **Notify** - Toggle a special notify role for yourself to get notified when the doc starts streaming.  
 **Who** - Get information about a user  
 **Ping** - Get the latency for HIVE  
-**Ask** - Use this command to send your question to a special channel for questions during the live stream.  
+**Ask** - Use this command to send your question to a special channel for questions during the live stream.  This can be EXTREMELY helpful as the live stream chat gets flooded fairly quickly.  
   
 ### Fun Commands
 **ThreeLawsSafe** - The laws of bots!  
