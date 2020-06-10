@@ -24,4 +24,7 @@ You are not required to send karma every time someone helps you, nor are they re
 ## Someone is abusing the karma system by giving me negative karma everyday
 Report this to the staff and we'll look into it.  
   
-It should be known that we are **RECORDING** all transactions and we ask that everyone use the karma system **RESPONSIBLY**. 
+It should be known that we are **RECORDING** all transactions and we ask that everyone use the karma system **RESPONSIBLY**.
+
+## 0.17.5 Update
+As of the 0.17.5 update, we have removed the ability to all users to manually change their nickname in discord.  Don't worry, this ability is still there, just using the nick command instead.  With this nickname control, we have introduced a more visual way of showing your karma rank!  We are still working on documentation but while this is being constructed we invite everyone to use the karma system as much as possible! 
