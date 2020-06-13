@@ -13,7 +13,7 @@ Here are the commands:
 **~getpoints** - Get the current amount of points you have.  (NOTE: EVERYONE starts with 5)  
 **~karma** - Get this explanation sent to you via HIVE  
 **++ @USER** - Send POSITIVE karma to a user by mentioning their name. (ex. _++ @Joe_)  
-**-- @USER** - Send NEGATIVE karma to a user by mentioning their name. (ex. _++ @Joe_)  
+**-- @USER** - Send NEGATIVE karma to a user by mentioning their name. (ex. _-- @Joe_)  
 
 # Do I HAVE to use my points?
 **Short answer:** No  
