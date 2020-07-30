@@ -21,6 +21,13 @@ Here are the commands:
 
 You are not required to send karma every time someone helps you, nor are they required to give you karma if you assist them.  This system uses the courtesy system.  Like tipping.  If you feel as if you want to reward then in some fashion, exchange your points for karma to that user.  We are asking that users RESPECT the decision of giving away karma.  You SHOULD NOT ask for karma, nor should you expect karma after helping someone.  We fully appreciate the help from everyone in the community and strive to continue that path going forward.
 
+# SYMBOLS
+Current Standard/Requirements:  
+Active Contributor: :star2:  
+Karma >= 60: :large_orange_diamond:   
+Karma >= 40 :diamond_shape_with_a_dot_inside:   
+Karma >= 20 :small_blue_diamond:  
+
 ## Someone is abusing the karma system by giving me negative karma everyday
 Report this to the staff and we'll look into it.  
   
