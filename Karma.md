@@ -11,15 +11,14 @@ In order to send karma (positive or negative), you must accumulate at least one 
 Here are the commands:  
 **~getkarma** - Output your current karma rank  
 **~getpoints** - Get the current amount of points you have.  (NOTE: EVERYONE starts with 5)  
-**~karma** - Get this explanation sent to you via HIVE  
-**++ @USER** - Send POSITIVE karma to a user by mentioning their name. (ex. _++ @Joe_)  
-**-- @USER** - Send NEGATIVE karma to a user by mentioning their name. (ex. _-- @Joe_)  
+**~karma** - Get this explanation sent to you via HIVE
+**~kUserInfo** - Get a nice embed layout of your karma stats.
 
 # Do I HAVE to use my points?
 **Short answer:** No  
 **Long answer:** What else are you going to do with them?
 
-You are not required to send karma every time someone helps you, nor are they required to give you karma if you assist them.  This system uses the courtesy system.  Like tipping.  If you feel as if you want to reward then in some fashion, exchange your points for karma to that user.  We are asking that users RESPECT the decision of giving away karma.  You SHOULD NOT ask for karma, nor should you expect karma after helping someone.  We fully appreciate the help from everyone in the community and strive to continue that path going forward.
+You are not required to send karma every time someone helps you, likewise they are not required to give you karma if you assist them.  This system uses the courtesy system.  Like tipping.  If you feel as if you want to reward then in some fashion, exchange your points for karma to that user.  We are asking that users RESPECT the decision of giving away karma.  You SHOULD NOT ask for karma, nor should you expect karma after helping someone.  We fully appreciate the help from everyone in the community and strive to continue that path going forward.
 
 # SYMBOLS
 Current Standard/Requirements:  
