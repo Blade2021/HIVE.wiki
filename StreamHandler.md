@@ -9,3 +9,9 @@ The breaker for the adverts lies here.  If the stream is getting bombarded with 
 
 **TRUE** = Adverts will be allowed on the stream.<br>
 **FALSE** = Adverts will be disabled from being requested.
+
+## List of Adverts
+This command will list all adverts that are registered in the system.
+
+`/listAdverts`
+
